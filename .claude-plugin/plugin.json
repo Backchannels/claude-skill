@@ -1,0 +1,15 @@
+{
+  "name": "backchannels",
+  "displayName": "Backchannels",
+  "version": "0.1.0",
+  "description": "Ask who reviewed a competitor's software: how many people, at how many companies, and in which roles.",
+  "author": { "name": "Backchannels", "email": "info@backchannels.co", "url": "https://www.backchannels.co" },
+  "homepage": "https://www.backchannels.co",
+  "repository": "https://github.com/backchannels/claude-skill",
+  "license": "MIT",
+  "keywords": ["sales", "prospecting", "competitors", "software-reviews", "gtm"],
+  "documentationUrl": "https://github.com/backchannels/claude-skill#readme",
+  "supportUrl": "https://www.backchannels.co/contact",
+  "privacyPolicyUrl": "https://www.backchannels.co/privacy-policy",
+  "termsOfServiceUrl": "https://www.backchannels.co/terms-of-service"
+}

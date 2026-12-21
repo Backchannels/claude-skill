@@ -1,0 +1,12 @@
+{
+  "name": "backchannels",
+  "description": "Backchannels plugins for Claude.",
+  "owner": { "name": "Backchannels", "email": "info@backchannels.co" },
+  "plugins": [
+    {
+      "name": "backchannels",
+      "source": "./",
+      "description": "Ask who reviewed a competitor's software: how many people, at how many companies, and in which roles."
+    }
+  ]
+}
