@@ -16,7 +16,7 @@ You can narrow it by department, company size and country, or compare products:
 - "How many people in sales reviewed Gong in the US?"
 - "Has anyone reviewed both Gong and Salesloft?"
 
-It covers about 750 business software products. No account or API key needed.
+It covers about 750 business software products. Counting needs no account or API key.
 
 ## Install
 
@@ -31,18 +31,30 @@ Then ask a question, or type `/backchannels:who-reviewed` and a product name.
 
 ## What you get
 
-Counts: people, companies and the most common roles. Anything under 10 shows as
-"fewer than 10". You don't get names here. To see the people, open the
-product's page on [backchannels.co](https://www.backchannels.co) and sign up.
+**Without an account:** counts of people, companies and the most common roles.
+Anything under 10 shows as "fewer than 10". No names.
+
+**With a Backchannels account:** the people themselves, for 1 credit each.
+
+```
+> /backchannels:find-people 10 people in sales who reviewed Gong
+```
+
+Claude counts first, agrees on a number with you, then unlocks them: name,
+title, company and LinkedIn profile. There are no email addresses. To connect
+your account, type `/mcp`, choose backchannels and sign in. To disconnect, go to
+[backchannels.co/connect](https://www.backchannels.co/connect).
 
 These people wrote a public review of the product. Some may have stopped using
 it, and they are not all of its customers.
 
 ## What it sends
 
-The product and the filters you asked about, to the Backchannels API. Nothing
-else from your conversation or your files. The whole skill is one readable
-file: [SKILL.md](skills/who-reviewed/SKILL.md).
+The product and the filters you asked about, to the Backchannels API, and with an
+account, how many people to unlock. Nothing else from your conversation or your
+files. Both skills are plain text you can read:
+[who-reviewed](skills/who-reviewed/SKILL.md) and
+[find-people](skills/find-people/SKILL.md).
 
 ## Help
 

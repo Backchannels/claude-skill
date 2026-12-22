@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "backchannels": {
+      "type": "http",
+      "url": "https://api.backchannels.co/mcp"
+    }
+  }
+}

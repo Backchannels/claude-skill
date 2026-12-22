@@ -1,8 +1,8 @@
 {
   "name": "backchannels",
   "displayName": "Backchannels",
-  "version": "0.1.0",
-  "description": "Ask who reviewed a competitor's software: how many people, at how many companies, and in which roles.",
+  "version": "0.2.0",
+  "description": "Ask who reviewed a competitor's software: how many people, at how many companies, and in which roles. With an account, unlock the people themselves.",
   "author": { "name": "Backchannels", "email": "info@backchannels.co", "url": "https://www.backchannels.co" },
   "homepage": "https://www.backchannels.co",
   "repository": "https://github.com/backchannels/claude-skill",
