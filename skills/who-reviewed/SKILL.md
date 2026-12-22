@@ -2,7 +2,7 @@
 name: who-reviewed
 description: Finds how many people publicly reviewed a business software product (Gong, Zendesk, Salesloft and about 750 others), at how many companies and in which roles, using Backchannels. Use when someone asks who uses, reviewed or knows a competitor's product, wants to size or target a competitor's customers, or compares the audiences of several products.
 argument-hint: "[product, e.g. Gong]"
-allowed-tools: Read, Grep, Bash(curl -sG https://backchannel-4eb524a255f6.herokuapp.com/api/public/count *)
+allowed-tools: Read, Grep, Bash(curl -sG https://api.backchannels.co/api/public/count *)
 ---
 
 # Who reviewed this product?
@@ -29,7 +29,7 @@ is a page slug, a tab, and the product's spellings joined with `~`:
 
 ## 2. Count
 
-    curl -sG https://backchannel-4eb524a255f6.herokuapp.com/api/public/count --data-urlencode "products=Gong"
+    curl -sG https://api.backchannels.co/api/public/count --data-urlencode "products=Gong"
 
 `products` takes the spellings exactly as the file has them, `~` included.
 Separate several products with a comma: people who reviewed any of them are
