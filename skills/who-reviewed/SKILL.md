@@ -40,8 +40,8 @@ Optional filters, each with its own `--data-urlencode`. Separate values with com
 
 | Filter | Example | Values |
 |---|---|---|
-| `functions` | `Sales,Business Development` | A department from the list below, spelled the same way |
-| `ranges` | `51-200,201-500` | Company size, always low-high. For 1,000 or more: `1001-999999` |
+| `functions` | `Sales,Business Development` | A department from the list below (case doesn't matter) |
+| `ranges` | `51-200,201-500` | Company size in employees, always low-high. For 1,000 or more: `1001-999999` |
 | `locations` | `US,GB` | Countries: two- or three-letter codes (`US`, `USA`) or English names |
 | `excludeProducts` | `Salesloft` | Leaves out people who reviewed this one too |
 
@@ -60,9 +60,12 @@ and `products` (companies per product). "fewer than 10" means exactly that:
 repeat the words, never a number. The limit is 30 requests a minute; on a 429,
 wait a minute.
 
-An answer with `error` counted nothing. Say what it says. For a product we
-don't have, offer the names in `products_not_found[].closest`, or look for
-them in the file, and count again with the one the person picks.
+An answer with `error` counted nothing. A product, country, department, size
+or filter name we don't recognise is always an error, and it says what we
+take. Say what it says. For a product we don't have, offer the names in
+`products_not_found[].closest`, or look for them in the file, and count again
+with the one the person picks; the same for `departments_not_found[].closest`.
+Never give a count from a request that had an error.
 
 ## 3. Answer
 
