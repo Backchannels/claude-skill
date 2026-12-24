@@ -21,7 +21,9 @@ the who-reviewed skill: it gives counts without one.
    several fit (Zendesk has Sell, Support Suite and others), use the one that
    fits what they sell and say which.
 2. `count_people` with their filters. Tell them how many people match, and how
-   many credits they have.
+   many credits they have. If it says `already_unlocked`, they have some of
+   these people already: `list_unlocked_people` shows them, free. If it says
+   `free_start`, the account is new: say what it started with.
 3. Agree on a number. If they already gave one, that is the number. If they
    didn't, ask. Never choose it for them, and never unlock more to fill a list.
 4. `unlock_people` with that number and the same filters. It takes up to 25 at a
@@ -31,6 +33,10 @@ the who-reviewed skill: it gives counts without one.
 
 For people they already have, use `list_unlocked_people`. It is free. Don't
 unlock again.
+
+Countries take a code (`US`, `USA`) or the English name. If a tool answers
+that it doesn't know a product or a country, say so and offer what it
+suggests. Never guess a count.
 
 ## Be accurate
 

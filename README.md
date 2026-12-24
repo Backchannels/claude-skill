@@ -34,7 +34,8 @@ Then ask a question, or type `/backchannels:who-reviewed` and a product name.
 **Without an account:** counts of people, companies and the most common roles.
 Anything under 10 shows as "fewer than 10". No names.
 
-**With a Backchannels account:** the people themselves, for 1 credit each.
+**With a Backchannels account:** the people themselves, for 1 credit each. A
+new account starts with a few free contacts (one free account per company).
 
 ```
 > /backchannels:find-people 10 people in sales who reviewed Gong

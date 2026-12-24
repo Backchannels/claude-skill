@@ -42,7 +42,7 @@ Optional filters, each with its own `--data-urlencode`. Separate values with com
 |---|---|---|
 | `functions` | `Sales,Business Development` | A department from the list below, spelled the same way |
 | `ranges` | `51-200,201-500` | Company size, always low-high. For 1,000 or more: `1001-999999` |
-| `locations` | `USA,GBR` | Three-letter country codes. Two letters give wrong counts |
+| `locations` | `US,GB` | Countries: two- or three-letter codes (`US`, `USA`) or English names |
 | `excludeProducts` | `Salesloft` | Leaves out people who reviewed this one too |
 
 Departments: Administrative, Analyst, Art / Creative, Business Development,
@@ -59,6 +59,10 @@ The answer has `buyers` (people), `companies`, `titles` (the most common roles)
 and `products` (companies per product). "fewer than 10" means exactly that:
 repeat the words, never a number. The limit is 30 requests a minute; on a 429,
 wait a minute.
+
+An answer with `error` counted nothing. Say what it says. For a product we
+don't have, offer the names in `products_not_found[].closest`, or look for
+them in the file, and count again with the one the person picks.
 
 ## 3. Answer
 
